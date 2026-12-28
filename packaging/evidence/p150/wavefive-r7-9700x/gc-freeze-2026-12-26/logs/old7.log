@@ -1,0 +1,61 @@
+1450 test trials
+day 1: 35 trials
+day 2: 50 trials
+day 3: 49 trials
+day 4: 25 trials
+day 5: 25 trials
+day 6: 50 trials
+day 7: 35 trials
+day 8: 35 trials
+day 9: 49 trials
+day 10: 45 trials
+day 11: 37 trials
+day 12: 18 trials
+day 13: 45 trials
+day 14: 45 trials
+day 15: 9 trials
+day 16: 35 trials
+day 17: 50 trials
+day 18: 15 trials
+day 19: 25 trials
+day 20: 20 trials
+day 21: 45 trials
+day 22: 34 trials
+day 23: 50 trials
+day 24: 25 trials
+day 25: 30 trials
+day 26: 50 trials
+day 27: 24 trials
+day 29: 25 trials
+day 30: 50 trials
+day 31: 49 trials
+day 34: 25 trials
+day 35: 25 trials
+day 36: 49 trials
+day 37: 47 trials
+day 38: 49 trials
+day 39: 24 trials
+day 40: 47 trials
+day 41: 26 trials
+day 42: 24 trials
+day 43: 30 trials
+day 44: 25 trials
+{
+ "date": "2026-12-26T01:49:34+09:00",
+ "commit": "541429b",
+ "tt_metal": "18b718f8",
+ "profile": "accurate",
+ "split": "test",
+ "trials": 1450,
+ "steps": 325182,
+ "step_ms": {
+  "median": 0.5844800034537911,
+  "p99": 0.6772566580912098,
+  "max": 50.598076020833105,
+  "mean": 0.5918845510241235
+ },
+ "step_budget_ms": 80,
+ "bin_ms": 20,
+ "trial_s_median": 0.1293110350088682
+}
+SUMMARY {"name": "old7", "commit": "541429b", "date": "2026-12-26T01:49:34+0900", "steps": 325182, "step_ms": {"median": 0.5845, "p99": 0.6773, "p99.9": 1.0, "max": 50.5981}, "steps_over_5ms": [307242], "gc": {"after_capture": {"collections": [444, 40, 3], "count": [509, 4, 7], "freeze_count": 375}, "after_loop": {"collections": [539, 49, 4], "count": [511, 0, 1], "freeze_count": 375}, "passes_in_window": {"0": 95, "1": 9, "2": 1}, "longest_pass_ms": {"0": 0.178, "1": 0.699, "2": 49.999}, "forced_full_pass_after_run_ms": 56.597}, "logits": {"trials": 1450, "recorded_trials": 1450, "same_tags": true, "bit_identical_trials": 1450}}

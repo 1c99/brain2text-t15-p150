@@ -1,0 +1,11 @@
+The development commit that registered the accuracy gate. Read on 2026-12-28 with `git log` and `git rev-parse` from the
+development repository, which is not public. The blob ids are git's own: `git hash-object docs/GATES.md` in this
+repository gives the same id while the file is unchanged since that commit.
+
+commit          10f174b99a2444847b433c4a435455732814669e
+author date     2026-12-24T02:35:26+09:00
+committer date  2026-12-24T02:35:26+09:00
+subject         M0: plan, pre-registered gate, host reference and streaming GRU step
+body, one line  The checkpoint and data are not downloaded yet (Dryad needs a token or a browser check).
+blob            1a9a6da7e3fd70c749663e93b4eac9567ef52be1  docs/GATES.md
+blob            8b253da2c7a81fde378638d76a93ad2bc57c4ec7  code/tt_brain2text/gate.py

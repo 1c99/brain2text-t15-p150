@@ -1,0 +1,61 @@
+1450 test trials
+day 1: 35 trials
+day 2: 50 trials
+day 3: 49 trials
+day 4: 25 trials
+day 5: 25 trials
+day 6: 50 trials
+day 7: 35 trials
+day 8: 35 trials
+day 9: 49 trials
+day 10: 45 trials
+day 11: 37 trials
+day 12: 18 trials
+day 13: 45 trials
+day 14: 45 trials
+day 15: 9 trials
+day 16: 35 trials
+day 17: 50 trials
+day 18: 15 trials
+day 19: 25 trials
+day 20: 20 trials
+day 21: 45 trials
+day 22: 34 trials
+day 23: 50 trials
+day 24: 25 trials
+day 25: 30 trials
+day 26: 50 trials
+day 27: 24 trials
+day 29: 25 trials
+day 30: 50 trials
+day 31: 49 trials
+day 34: 25 trials
+day 35: 25 trials
+day 36: 49 trials
+day 37: 47 trials
+day 38: 49 trials
+day 39: 24 trials
+day 40: 47 trials
+day 41: 26 trials
+day 42: 24 trials
+day 43: 30 trials
+day 44: 25 trials
+{
+ "date": "2026-12-26T01:23:28+09:00",
+ "commit": "bbc7d4d",
+ "tt_metal": "18b718f8",
+ "profile": "accurate",
+ "split": "test",
+ "trials": 1450,
+ "steps": 325182,
+ "step_ms": {
+  "median": 0.5805909750051796,
+  "p99": 0.6454976357053965,
+  "max": 1.2493879767134786,
+  "mean": 0.5826895480101203
+ },
+ "step_budget_ms": 80,
+ "bin_ms": 20,
+ "trial_s_median": 0.12733592101722024
+}
+SUMMARY {"name": "new6", "commit": "bbc7d4d", "date": "2026-12-26T01:23:28+0900", "steps": 325182, "step_ms": {"median": 0.5806, "p99": 0.6455, "p99.9": 0.7232, "max": 1.2494}, "steps_over_5ms": [], "gc": {"after_capture": {"collections": [444, 40, 4], "count": [5, 0, 0], "freeze_count": 239559}, "after_loop": {"collections": [540, 48, 4], "count": [511, 8, 8], "freeze_count": 239559}, "passes_in_window": {"0": 96, "1": 8, "2": 0}, "longest_pass_ms": {"0": 0.088, "1": 0.065, "2": 0}, "forced_full_pass_after_run_ms": 53.007}, "logits": {"trials": 1450, "recorded_trials": 1450, "same_tags": true, "bit_identical_trials": 1450}}

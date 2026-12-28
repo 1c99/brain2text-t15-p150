@@ -1,0 +1,21 @@
+{
+ "source": "Dryad public API, dataset and file metadata only (no data file was downloaded)",
+ "url": "https://datadryad.org/api/v2/versions/374060/files",
+ "queried": "2026-12-24",
+ "doi": "doi:10.5061/dryad.dncjsxm85",
+ "licence": "https://spdx.org/licenses/CC0-1.0.html",
+ "files": [
+  {
+   "path": "t15_copyTask_neuralData.zip",
+   "size": 11051034483,
+   "digestType": "sha-256",
+   "digest": "fb828fa7ef937aca405d6912addc876f6747f75a8a1711f6d2052aacf34ec5b5"
+  },
+  {
+   "path": "t15_pretrained_rnn_baseline.zip",
+   "size": 484944889,
+   "digestType": "sha-256",
+   "digest": "04ab2275eeb48abad9b4011dde6f7c9e5dd9f643b8a677c1ba5e06dc53bb4111"
+  }
+ ]
+}

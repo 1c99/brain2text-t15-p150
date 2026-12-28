@@ -1,0 +1,210 @@
+== old1 2026-12-25T23:59:12+09:00
+ 23:59:12 up 4 days,  4:03,  3 users,  load average: 2.40, 2.92, 3.13
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11718639006
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 11 10 python
+ 143355  3.1 58784   5   0 gnome-shell
+ 143128  0.5 11820  10   0 Xorg
+   2208  0.4 867716 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   0   0 kcompactd0
+ 142418  0.3  6300   8   0 (name removed)
+after old1 rc=0
+ 00:02:31 up 4 days,  4:06,  3 users,  load average: 3.10, 3.10, 3.17
+	Maximum resident set size (kbytes): 3735916
+== new1 2026-12-26T00:02:31+09:00
+ 00:02:31 up 4 days,  4:06,  3 users,  load average: 3.10, 3.10, 3.17
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11718747555
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 8 10 python
+ 143355  3.1 58736   5   0 gnome-shell
+ 143128  0.5 11820  10   0 Xorg
+   2208  0.4 867736 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   2   0 kcompactd0
+ 142418  0.3  6300   4   0 (name removed)
+after new1 rc=0
+ 00:05:49 up 4 days,  4:09,  3 users,  load average: 3.18, 3.16, 3.17
+	Maximum resident set size (kbytes): 3740540
+== old2 2026-12-26T00:06:19+09:00
+ 00:06:19 up 4 days,  4:10,  3 users,  load average: 2.66, 3.03, 3.13
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11718851081
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 8 10 python
+ 143355  3.1 58744  11   0 gnome-shell
+ 143128  0.5 11820   9   0 Xorg
+   2208  0.4 867740 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0  12   0 kcompactd0
+ 142418  0.3  6300   5   0 (name removed)
+after old2 rc=0
+ 00:09:37 up 4 days,  4:13,  3 users,  load average: 2.89, 2.98, 3.08
+	Maximum resident set size (kbytes): 3747072
+== new2 2026-12-26T00:09:37+09:00
+ 00:09:37 up 4 days,  4:13,  3 users,  load average: 2.89, 2.98, 3.08
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11718958291
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 0 10 python
+ 143355  3.1 58740  13   0 gnome-shell
+ 143128  0.5 11820  12   0 Xorg
+   2208  0.4 867744 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   2   0 kcompactd0
+ 142418  0.3  6300   5   0 (name removed)
+after new2 rc=0
+ 00:12:55 up 4 days,  4:16,  3 users,  load average: 2.97, 2.96, 3.04
+	Maximum resident set size (kbytes): 3739968
+== old3 2026-12-26T00:13:25+09:00
+ 00:13:25 up 4 days,  4:17,  3 users,  load average: 2.45, 2.83, 3.00
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11719074721
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 11 10 python
+ 143355  3.1 58796   8   0 gnome-shell
+ 143128  0.5 11820  10   0 Xorg
+   2208  0.4 867748 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   0   0 kcompactd0
+ 142418  0.3  6300   1   0 (name removed)
+after old3 rc=0
+ 00:16:43 up 4 days,  4:20,  3 users,  load average: 3.55, 3.14, 3.08
+	Maximum resident set size (kbytes): 3774456
+== new3 2026-12-26T00:16:43+09:00
+ 00:16:43 up 4 days,  4:20,  3 users,  load average: 3.55, 3.14, 3.08
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11719187303
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 3 10 python
+ 143355  3.1 64520   1   0 gnome-shell
+ 143128  0.5 11824  13   0 Xorg
+   2208  0.4 867748 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   1   0 kcompactd0
+ 142418  0.3  7320   2   0 (name removed)
+after new3 rc=0
+ 00:20:01 up 4 days,  4:23,  3 users,  load average: 2.84, 2.98, 3.03
+	Maximum resident set size (kbytes): 3733468
+== old4 2026-12-26T00:20:31+09:00
+ 00:20:31 up 4 days,  4:24,  3 users,  load average: 2.43, 2.87, 2.99
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11719299496
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 11 10 python
+ 143355  3.1 64480   4   0 gnome-shell
+ 143128  0.5 11824   2   0 Xorg
+   2208  0.4 867756 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   6   0 kcompactd0
+ 142418  0.3  7320   4   0 (name removed)
+after old4 rc=0
+ 00:23:49 up 4 days,  4:27,  3 users,  load average: 2.89, 2.90, 2.99
+	Maximum resident set size (kbytes): 3719036
+== new4 2026-12-26T00:23:49+09:00
+ 00:23:49 up 4 days,  4:27,  3 users,  load average: 2.89, 2.90, 2.99
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11719411795
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 8 10 python
+ 143355  3.1 64676   5   0 gnome-shell
+ 143128  0.5 11824   4   0 Xorg
+   2208  0.4 867760 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   4   0 kcompactd0
+ 142418  0.3  7320   6   0 (name removed)
+after new4 rc=0
+ 00:27:07 up 4 days,  4:30,  3 users,  load average: 2.90, 2.92, 2.99
+	Maximum resident set size (kbytes): 3732392
+== old5 2026-12-26T00:27:37+09:00
+ 00:27:37 up 4 days,  4:31,  3 users,  load average: 2.54, 2.83, 2.96
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11719525747
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 11860280 0 10 python
+ 143355  3.1 64728   3   0 gnome-shell
+ 143128  0.5 11824   4   0 Xorg
+   2208  0.4 867800 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0  10   0 kcompactd0
+ 142418  0.3  7320   1   0 (name removed)
+after old5 rc=0
+ 00:30:57 up 4 days,  4:34,  3 users,  load average: 6.53, 3.96, 3.33
+	Maximum resident set size (kbytes): 3728172
+== new5 2026-12-26T00:30:57+09:00
+ 00:30:57 up 4 days,  4:34,  3 users,  load average: 6.53, 3.96, 3.33
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11719626045
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 13819064 6 10 python
+ 143355  3.1 64736   8   0 gnome-shell
+ 143128  0.5 11824  10   0 Xorg
+   2208  0.4 867804 11  19 dockerd
+    144  0.4     0   9   0 kswapd0
+    122  0.4     0   7   0 kcompactd0
+ 142418  0.3  7320   7   0 (name removed)
+after new5 rc=0
+ 00:34:22 up 4 days,  4:38,  3 users,  load average: 5.34, 5.28, 4.03
+	Maximum resident set size (kbytes): 3718112
+== old6 2026-12-26T01:16:52+09:00
+ 01:16:52 up 4 days,  5:20,  4 users,  load average: 2.81, 2.73, 2.73
+some avg10=0.30 avg60=0.08 avg300=0.01 total=11720692815
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+ 289551  318 997012  8  10 python
+1221279  113 17030444 11 10 python
+ 143355  3.1 65344   2   0 gnome-shell
+ 143128  0.5 11824  12   0 Xorg
+   2208  0.4 867980 11  19 dockerd
+    144  0.4     0   2   0 kswapd0
+    122  0.4     0   4   0 kcompactd0
+after old6 rc=0
+ 01:20:11 up 4 days,  5:24,  4 users,  load average: 2.99, 2.88, 2.80
+	Maximum resident set size (kbytes): 3748112
+== new6 2026-12-26T01:20:11+09:00
+ 01:20:11 up 4 days,  5:24,  4 users,  load average: 2.99, 2.88, 2.80
+some avg10=0.00 avg60=0.00 avg300=0.00 total=11720828718
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+1221279  113 17030444 8 10 python
+ 143355  3.1 65256   1   0 gnome-shell
+ 143128  0.5 11824   4   0 Xorg
+   2208  0.4 867980 11  19 dockerd
+    144  0.4     0   2   0 kswapd0
+    122  0.4     0  15   0 kcompactd0
+ 142418  0.3  7332   3   0 (name removed)
+after new6 rc=0
+ 01:23:29 up 4 days,  5:27,  5 users,  load average: 3.62, 3.34, 3.00
+	Maximum resident set size (kbytes): 3727480
+== old7 2026-12-26T01:46:10+09:00
+ 01:46:10 up 4 days,  5:50,  7 users,  load average: 5.29, 3.87, 3.12
+some avg10=0.39 avg60=2.33 avg300=1.56 total=11728940246
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+ 326814  127 561456  0  19 python
+1221279  113 17030444 11 10 python
+ 143355  3.1 65884  10   0 gnome-shell
+ 326090  0.6     0  14   0 kworker/u64:7-flush-259:0
+ 143128  0.5 11824   6   0 Xorg
+   2208  0.4 1633280 11 19 dockerd
+    144  0.4     0   2   0 kswapd0
+after old7 rc=0
+ 01:49:34 up 4 days,  5:53,  6 users,  load average: 4.41, 4.27, 3.45
+	Maximum resident set size (kbytes): 3733304
+== new7 2026-12-26T01:49:34+09:00
+ 01:49:34 up 4 days,  5:53,  6 users,  load average: 4.41, 4.27, 3.45
+some avg10=0.04 avg60=0.15 avg300=0.82 total=11729742583
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+    PID %CPU   RSS PSR  NI COMMAND
+ 333993  354 1166056 11 10 python
+1221279  113 17030444 0 10 python
+ 143355  3.1 65832  10   0 gnome-shell
+ 143128  0.5 11824   7   0 Xorg
+   2208  0.5 1420168 11 19 dockerd
+    144  0.4     0   5   0 kswapd0
+    122  0.4     0   7   0 kcompactd0
+after new7 rc=0
+ 01:52:55 up 4 days,  5:56,  7 users,  load average: 3.12, 3.93, 3.49
+	Maximum resident set size (kbytes): 3740196

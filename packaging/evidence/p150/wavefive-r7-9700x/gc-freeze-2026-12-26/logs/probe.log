@@ -1,0 +1,61 @@
+1450 test trials
+day 1: 35 trials
+day 2: 50 trials
+day 3: 49 trials
+day 4: 25 trials
+day 5: 25 trials
+day 6: 50 trials
+day 7: 35 trials
+day 8: 35 trials
+day 9: 49 trials
+day 10: 45 trials
+day 11: 37 trials
+day 12: 18 trials
+day 13: 45 trials
+day 14: 45 trials
+day 15: 9 trials
+day 16: 35 trials
+day 17: 50 trials
+day 18: 15 trials
+day 19: 25 trials
+day 20: 20 trials
+day 21: 45 trials
+day 22: 34 trials
+day 23: 50 trials
+day 24: 25 trials
+day 25: 30 trials
+day 26: 50 trials
+day 27: 24 trials
+day 29: 25 trials
+day 30: 50 trials
+day 31: 49 trials
+day 34: 25 trials
+day 35: 25 trials
+day 36: 49 trials
+day 37: 47 trials
+day 38: 49 trials
+day 39: 24 trials
+day 40: 47 trials
+day 41: 26 trials
+day 42: 24 trials
+day 43: 30 trials
+day 44: 25 trials
+{
+ "date": "2026-12-26T00:39:05+09:00",
+ "commit": "7144cde",
+ "tt_metal": "18b718f8",
+ "profile": "accurate",
+ "split": "test",
+ "trials": 1450,
+ "steps": 325182,
+ "step_ms": {
+  "median": 0.5809440044686198,
+  "p99": 0.6433830130845308,
+  "max": 1.5806269948370755,
+  "mean": 0.5829492951641232
+ },
+ "step_budget_ms": 80,
+ "bin_ms": 20,
+ "trial_s_median": 0.1274677834881004
+}
+SUMMARY {"freeze_count": 239548, "unfrozen_tracked_objects": 1988, "full_pass_ms_frozen": [0.1, 0.046, 0.045], "commit": "7144cde", "steps": 325182, "date": "2026-12-26T00:39:05+0900"}

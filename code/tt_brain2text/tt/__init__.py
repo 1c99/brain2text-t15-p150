@@ -1,0 +1,1 @@
+"""TTNN device path."""

@@ -1,0 +1,47 @@
+{
+ "logits": "ref_fp32_val.pt",
+ "meta": {
+  "role": "fp32",
+  "split": "val",
+  "commit": "eb13fce",
+  "seconds": 424.9102483850147,
+  "trials": 1426,
+  "steps": 321773,
+  "torch_threads": 8
+ },
+ "full_val_split": true,
+ "per": 0.10192790877464245,
+ "edits": 4219,
+ "phonemes": 41392,
+ "trials": 1426,
+ "target": 0.101,
+ "tolerance": 0.01,
+ "verdict": "REPRODUCED",
+ "examples": [
+  {
+   "tag": "t15.2023.08.13/trial_0000",
+   "true": "Y UW | K AE N | S IY | DH AH | K OW D | AE T | DH IH S | P OY N T | AE Z | W EH L |",
+   "decoded": "Y UW | K AE N | S IY | DH AH | K OW D | AE T | DH IH S | P OY N T | AE Z | W IH L |"
+  },
+  {
+   "tag": "t15.2023.08.13/trial_0001",
+   "true": "HH AW | D AH Z | IH T | K IY P | DH AH | K AA S T | D AW N |",
+   "decoded": "HH AW | D AH S | IH T | K IY P | DH AH | K AA S T | T AW N T |"
+  },
+  {
+   "tag": "t15.2023.08.13/trial_0002",
+   "true": "N AA T | T UW | K AA N T R AH V ER SH AH L |",
+   "decoded": "N AA T | T UW | K AE N CH R UW F UW SH AH L |"
+  },
+  {
+   "tag": "t15.2023.08.13/trial_0003",
+   "true": "DH AH | JH UH R IY | AH N D | AH | JH AH JH | W ER K | T AH G EH DH ER | AA N | IH T |",
+   "decoded": "DH AH | JH UH R IY | AH N | AH | CH AH S T | W ER K | T AH G EH DH ER | AA N | IH T |"
+  },
+  {
+   "tag": "t15.2023.08.13/trial_0004",
+   "true": "W ER | K W AY T | V OW K AH L | AH B AW T | IH T |",
+   "decoded": "W ER | K W AY T | F UH K AH L | AH B AW T | IH T |"
+  }
+ ]
+}

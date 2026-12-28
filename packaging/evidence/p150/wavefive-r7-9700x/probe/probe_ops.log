@@ -1,0 +1,34 @@
+02:35:38 start (available 47223 MB, cap 6000 MB)
+tanh signature: 
+        Applies tanh to :attr:`input_tensor` element-wise.
+
+        .. math::
+            \mathrm{output\_tensor}_i = tanh(\mathrm{input\_tensor}_i)
+
+        Args:
+            input_tensor (ttnn.Tensor): the input tensor.
+
+        Keyword Args:
+            memory_config (ttnn.MemoryConfig, optional): Memory configuration for the operation. Defaults to `None`.
+            output_tensor (ttnn.Tenso
+sigmoid_accurate {"pcc": 0.9999999999999972, "nrmse": 8.064407625981445e-08, "max_abs": 1.1920928955078125e-07, "golden_absmax": 0.9999954700469971}
+sigmoid {"pcc": 0.9999999999999972, "nrmse": 8.064407625981445e-08, "max_abs": 1.1920928955078125e-07, "golden_absmax": 0.9999954700469971}
+tanh {"pcc": 0.9999999999999996, "nrmse": 2.569544474548901e-08, "max_abs": 5.960464477539063e-08, "golden_absmax": 1.0}
+tanh{'fast_and_approximate_mode': False} {"pcc": 0.9999999999999996, "nrmse": 2.569544474548901e-08, "max_abs": 5.960464477539063e-08, "golden_absmax": 1.0}
+tanh {'accuracy': True} -> TypeError 
+ttnn.tanh(): incompatible function arguments.
+
+Called with:
+  tanh(ttnn.Tensor, accuracy=True)
+
+Available signatures:
+ 
+softsign {"pcc": 0.9999999999999981, "nrmse": 5.23805127946472e-08, "max_abs": 1.1920928955078125e-07, "golden_absmax": 0.9247056841850281}
+reshape shape Shape([1, 7168]) Layout.TILE
+reshape {"pcc": 1.0000000000000002, "nrmse": 0.0, "max_abs": 0.0, "golden_absmax": 12.281211853027344}
+linear_fp32in_bf16w_vs_fp32w {"pcc": 0.9999992087119834, "nrmse": 0.0013731029802432936, "max_abs": 0.007458806037902832, "golden_absmax": 4.716324806213379}
+linear_fp32in_bf16w_vs_bf16w {"pcc": 0.9999999052642692, "nrmse": 0.0006518646960638371, "max_abs": 0.0037549734115600586, "golden_absmax": 4.719295024871826}
+slice {"pcc": 1.0000000000000007, "nrmse": 0.0, "max_abs": 0.0, "golden_absmax": 3.6804282665252686}
+addcmul {"pcc": 0.9999999999999998, "nrmse": 3.0535330190016384e-08, "max_abs": 2.384185791015625e-07, "golden_absmax": 4.132082939147949}
+copy {"pcc": 1.0, "nrmse": 0.0, "max_abs": 0.0, "golden_absmax": 3.2796437740325928}
+{"sigmoid_accurate": {"pcc": 0.9999999999999972, "nrmse": 8.064407625981445e-08, "max_abs": 1.1920928955078125e-07, "golden_absmax": 0.9999954700469971}, "sigmoid": {"pcc": 0.9999999999999972, "nrmse": 8.064407625981445e-08, "max_abs": 1.1920928955078125e-07, "golden_absmax": 0.9999954700469971}, "tanh": {"pcc": 0.9999999999999996, "nrmse": 2.569544474548901e-08, "max_abs": 5.960464477539063e-08, "golden_absmax": 1.0}, "tanh{'fast_and_approximate_mode': False}": {"pcc": 0.9999999999999996, "nrmse": 2.569544474548901e-08, "max_abs": 5.960464477539063e-08, "golden_absmax": 1.0}, "softsign": {"pcc": 0.9999999999999981, "nrmse": 5.23805127946472e-08, "max_abs": 1.1920928955078125e-07, "golden_absmax": 0.9247056841850281}, "reshape": {"pcc": 1.0000000000000002, "nrmse": 0.0, "max_abs": 0.0, "golden_absmax": 12.281211853027344}, "linear_fp32in_bf16w_vs_fp32w": {"pcc": 0.9999992087119834, "nrmse": 0.0013731029802432936, "max_abs": 0.007458806037902832, "golden_absmax": 4.716324806213379}, "linear_fp32in_bf16w_vs_bf16w": {"pcc": 0.9999999052642692, "nrmse": 0.0006518646960638371, "max_abs": 0.0037549734115600586, "golden_absmax": 4.719295024871826}, "slice": {"pcc": 1.0000000000000007, "nrmse": 0.0, "max_abs": 0.0, "golden_absmax": 3.6804282665252686}, "addcmul": {"pcc": 0.9999999999999998, "nrmse": 3.0535330190016384e-08, "max_abs": 2.384185791015625e-07, "golden_absmax": 4.132082939147949}, "copy": {"pcc": 1.0, "nrmse": 0.0, "max_abs": 0.0, "golden_absmax": 3.2796437740325928}}

@@ -1,0 +1,57 @@
+brain2text-t15-p150
+Copyright 2026 1c99
+
+The port code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is unofficial and is not affiliated with or endorsed by Tenstorrent, UC Davis, BrainGate or the authors below.
+
+Research use only. Not a medical device. Not for diagnosis or treatment.
+
+Model and data (not included in this repository)
+  Card et al., "An Accurate and Rapidly Calibrating Speech Neuroprosthesis", N Engl J Med 2024,
+  doi:10.1056/NEJMoa2314132. The Brain-to-Text '25 baseline RNN checkpoint and the T15 copy-task neural data,
+  Dryad doi:10.5061/dryad.dncjsxm85, CC0 1.0. You download them yourself; they are not redistributed here.
+  Pinned by the sha256 of Dryad's listing of API version id 374060 (packaging/evidence/provenance/dryad_listing.json):
+    t15_pretrained_rnn_baseline.zip  04ab2275eeb48abad9b4011dde6f7c9e5dd9f643b8a677c1ba5e06dc53bb4111
+    t15_copyTask_neuralData.zip      fb828fa7ef937aca405d6912addc876f6747f75a8a1711f6d2052aacf34ec5b5
+  The upstream training and evaluation code (github.com/Neuroprosthetics-Lab/nejm-brain-to-text) has no licence
+  file. None of it is copied here: the model and the preprocessing are re-implemented from the paper, the
+  checkpoint's parameter names and shapes, and the published hyperparameters (rnn_args.yaml values: 5-layer GRU,
+  768 units, patch 14, stride 4, Gaussian smoothing std 2).
+
+Third-party code used
+  tt-metal / TTNN v0.81.0-rc1 (18b718f8cc9c9f15ecec754e28489d1dc915dd81), Tenstorrent, Apache-2.0, unmodified.
+  tt-med-common (code/tt_brain2text/_vendor/tt_med_common), the shared code of the tt-med ports, Apache-2.0. The
+  version, source commit and file sha256s of the vendored copy are in code/tt_brain2text/_vendor/tt_med_common.pin.json.
+  PyTorch (torch.nn.GRU is the fp32 and bf16 CPU reference), NumPy, h5py.
+
+Data
+  No neural data file is shipped. packaging/evidence/p150/wavefive-r7-9700x/ (m1/m1_per.json and m3/m1m3_run.log)
+  quotes the true and decoded phonemes of five validation sentences of the public CC0 dataset above.
+  The repository holds no other patient or participant data from it; code/tt_brain2text/arch.py lists the names of its
+  45 recording sessions, and packaging/evidence/provenance/data_zip_members.json names 41 of them with the sizes of their
+  files.
+
+Adapted code and upstream NOTICE files (Apache-2.0 section 4(d))
+
+Files here that are adapted from another project, each with the original's own copyright line:
+
+  code/tt_brain2text/_vendor/tt_med_common/vit.py: from tt-metal models/experimental/depth_anything_v2/tt/model_def.py: "SPDX-FileCopyrightText: © 2025 Tenstorrent AI ULC"
+
+----- begin tt-metal NOTICE (18b718f8) -----
+tt-metal
+Copyright 2026 Tenstorrent USA, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+----- end tt-metal NOTICE -----
+
+The rest of tt-metal's NOTICE covers LLVM-derived files and third-party build dependencies that this repository does not include.

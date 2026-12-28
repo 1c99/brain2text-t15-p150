@@ -1,0 +1,62 @@
+Mutation check of test_gcfreeze.py on a scratch copy of 9cbb8f1 code (2026-12-26). Each mutation is one edit.
+A failed test never releases its decoder, so the holder stays in the module and later releases cannot unfreeze.
+[follow-on] marks a test that fails only for that reason: run alone it passes.
+[3.12 only] marks a test that fails alone only because CPython 3.12 starts with 375 frozen objects and nothing
+unfreezes them; with a start count of 0 it would pass (inferred).
+The alone results are from a review (3.12.12, each test in a fresh process).
+
+clean, test_gcfreeze.py alone:
+6 passed in 2.76s
+
+mutation: delete gc.freeze()
+FAILED test_gcfreeze.py::test_capture_freezes_and_release_unfreezes
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order0]
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order1]
+FAILED test_gcfreeze.py::test_repeated_capture_needs_one_release  [follow-on]
+FAILED test_gcfreeze.py::test_unfrozen_even_if_releasing_the_trace_fails  [follow-on]
+FAILED test_gcfreeze.py::test_device_eval_releases_when_a_step_raises  [follow-on]
+6 failed in 2.94s
+
+mutation: delete gc.unfreeze()
+FAILED test_gcfreeze.py::test_capture_freezes_and_release_unfreezes
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order0]
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order1]
+FAILED test_gcfreeze.py::test_repeated_capture_needs_one_release
+FAILED test_gcfreeze.py::test_unfrozen_even_if_releasing_the_trace_fails
+FAILED test_gcfreeze.py::test_device_eval_releases_when_a_step_raises
+6 failed in 2.26s
+
+mutation: delete gcfreeze.hold(self) in capture()
+FAILED test_gcfreeze.py::test_capture_freezes_and_release_unfreezes
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order0]
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order1]
+FAILED test_gcfreeze.py::test_repeated_capture_needs_one_release  [3.12 only]
+FAILED test_gcfreeze.py::test_unfrozen_even_if_releasing_the_trace_fails  [3.12 only]
+FAILED test_gcfreeze.py::test_device_eval_releases_when_a_step_raises  [3.12 only]
+6 failed in 2.44s
+
+mutation: delete gcfreeze.drop(self) in release()
+FAILED test_gcfreeze.py::test_capture_freezes_and_release_unfreezes
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order0]
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order1]
+FAILED test_gcfreeze.py::test_repeated_capture_needs_one_release
+FAILED test_gcfreeze.py::test_unfrozen_even_if_releasing_the_trace_fails
+FAILED test_gcfreeze.py::test_device_eval_releases_when_a_step_raises
+6 failed in 2.49s
+
+mutation: freeze only for the first holder
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order0]
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order1]
+FAILED test_gcfreeze.py::test_repeated_capture_needs_one_release  [follow-on]
+FAILED test_gcfreeze.py::test_unfrozen_even_if_releasing_the_trace_fails  [follow-on]
+FAILED test_gcfreeze.py::test_device_eval_releases_when_a_step_raises  [follow-on]
+5 failed, 1 passed in 2.29s
+
+mutation: unfreeze on any release
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order0]
+FAILED test_gcfreeze.py::test_two_decoders_both_freeze_and_the_last_release_unfreezes[order1]
+2 failed, 4 passed in 2.35s
+
+mutation: no finally in device_eval.py
+FAILED test_gcfreeze.py::test_device_eval_releases_when_a_step_raises
+1 failed, 5 passed in 2.25s

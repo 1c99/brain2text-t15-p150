@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-24T03:40:25+09:00",
+ "commit": "eb13fce",
+ "tt_metal": "18b718f8",
+ "profile": "accurate",
+ "split": "val",
+ "trials": 1426,
+ "steps": 321773,
+ "step_ms": {
+  "median": 0.6190380081534386,
+  "p99": 1.999551535118368,
+  "max": 99.80485797859728,
+  "mean": 0.6656753808783811
+ },
+ "step_budget_ms": 80,
+ "bin_ms": 20,
+ "trial_s_median": 0.14386589350760914
+}
