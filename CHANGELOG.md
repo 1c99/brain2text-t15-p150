@@ -6,6 +6,21 @@ All notable changes to brain2text-t15-p150 are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-30
+
+No code change to the model or the device path, and no new measurement.
+
+### Added
+
+- The log of a reproduction test of 2026-12-28 (`packaging/evidence/p150/wavefive-r7-9700x/rerun-2026-12-28/card.log`):
+  a clean clone ran the device step on both splits and the gate again, and every gate row's distances and bound equal
+  the record's. The gate result stays the run of 2026-12-24.
+
+### Changed
+
+- Evidence notes: the heading of the notes of 2026-12-28 no longer says the records are unchanged without saying which
+  files were edited, and the edit of the two files says that review round numbers were dropped.
+
 ## [0.1.0] - 2026-12-28
 
 ### Added

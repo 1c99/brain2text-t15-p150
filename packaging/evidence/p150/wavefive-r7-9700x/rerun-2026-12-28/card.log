@@ -1,0 +1,317 @@
+2026-12-28 03:29:57 waiting for ~/.hosttest.lock, then trying ~/.p150.lock
+
+== 2026-12-28 03:29:57 KST card locks held
+ 03:29:57 up 6 days,  7:33,  5 users,  load average: 17.25, 15.17, 11.65
+
+== 2026-12-28 03:29:58 KST $ python examples/quickstart.py --ckpt t15_pretrained_rnn_baseline.zip --data hdf5_data_final --backend tt
+trial   t15.2023.08.13/trial_0000
+true    Y UW | K AE N | S IY | DH AH | K OW D | AE T | DH IH S | P OY N T | AE Z | W EH L |
+decoded Y UW | K AE N | S IY | DH AH | K OW D | AE T | DH IH S | P OY N T | AE Z | W IH L |
+rc=0
+
+== 2026-12-28 03:30:02 KST $ python -m pytest -q -m device -p no:cacheprovider --basetemp=~/brain-pub-2026-12-28/brain2text-t15-p150/pt-dev -rs
+.                                                                        [100%]
+1 passed, 52 deselected in 2.52s
+rc=0
+
+== 2026-12-28 03:30:06 KST $ systemd-run --user --scope -q -p MemoryMax=10G ./reproduce.sh --ckpt t15_pretrained_rnn_baseline.zip --data-zip t15_copyTask_neuralData.zip --steps device,gate
+checkout: ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150 (no tracked file of it is written)
+step inputs: both zips against Dryad's listing (sizes now, sha256 after the other checks)
+  ok t15_pretrained_rnn_baseline.zip: 484,944,889 bytes, as Dryad lists
+  ok t15_copyTask_neuralData.zip: 11,051,034,483 bytes, as Dryad lists
+commit: 45e8ddd, code/ clean
+work: ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro, the default (git-ignored eval/repro/ of this checkout)
+clone: ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone, made by this script at 45e8ddd, reused
+python: ~/brain-pub-2026-12-28/brain2text-t15-p150/venv-tt/bin/python3
+step inputs: sha256 of both zips
+  ok t15_pretrained_rnn_baseline.zip: sha256 04ab2275eeb48abad9b4011dde6f7c9e5dd9f643b8a677c1ba5e06dc53bb4111, as Dryad lists
+  ok t15_copyTask_neuralData.zip: sha256 fb828fa7ef937aca405d6912addc876f6747f75a8a1711f6d2052aacf34ec5b5, as Dryad lists
+step extract: data_val.hdf5 and data_test.hdf5 of every session into ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/hdf5_data_final
+  reused: an earlier call extracted it, and every file has the zip's size
+step device: device logits and step times on the p150a, test then val
+  $ env OMP_NUM_THREADS=8 TT_DISPATCH_CORE_TYPE=worker python3 -I ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone/code/scripts/device_eval.py ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone/code --ckpt ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/t15_pretrained_rnn_baseline.zip --data ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/hdf5_data_final --split test
+1450 test trials
+day 1: 35 trials
+day 2: 50 trials
+day 3: 49 trials
+day 4: 25 trials
+day 5: 25 trials
+day 6: 50 trials
+day 7: 35 trials
+day 8: 35 trials
+day 9: 49 trials
+day 10: 45 trials
+day 11: 37 trials
+day 12: 18 trials
+day 13: 45 trials
+day 14: 45 trials
+day 15: 9 trials
+day 16: 35 trials
+day 17: 50 trials
+day 18: 15 trials
+day 19: 25 trials
+day 20: 20 trials
+day 21: 45 trials
+day 22: 34 trials
+day 23: 50 trials
+day 24: 25 trials
+day 25: 30 trials
+day 26: 50 trials
+day 27: 24 trials
+day 29: 25 trials
+day 30: 50 trials
+day 31: 49 trials
+day 34: 25 trials
+day 35: 25 trials
+day 36: 49 trials
+day 37: 47 trials
+day 38: 49 trials
+day 39: 24 trials
+day 40: 47 trials
+day 41: 26 trials
+day 42: 24 trials
+day 43: 30 trials
+day 44: 25 trials
+{
+ "date": "2026-12-28T03:34:01+09:00",
+ "commit": "45e8ddd",
+ "tt_metal": "18b718f8",
+ "profile": "accurate",
+ "split": "test",
+ "trials": 1450,
+ "steps": 325182,
+ "step_ms": {
+  "median": 0.622688967268914,
+  "p99": 1.0369296441785991,
+  "max": 4.400364006869495,
+  "mean": 0.6333058941250661
+ },
+ "step_budget_ms": 80,
+ "bin_ms": 20,
+ "trial_s_median": 0.13797026901738718
+}
+  $ env OMP_NUM_THREADS=8 TT_DISPATCH_CORE_TYPE=worker python3 -I ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone/code/scripts/device_eval.py ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone/code --ckpt ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/t15_pretrained_rnn_baseline.zip --data ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/hdf5_data_final --split val
+1426 val trials
+day 1: 35 trials
+day 2: 49 trials
+day 3: 48 trials
+day 4: 25 trials
+day 5: 25 trials
+day 6: 49 trials
+day 7: 34 trials
+day 8: 35 trials
+day 9: 48 trials
+day 10: 44 trials
+day 11: 36 trials
+day 12: 17 trials
+day 13: 44 trials
+day 14: 44 trials
+day 15: 9 trials
+day 16: 33 trials
+day 17: 50 trials
+day 18: 15 trials
+day 19: 25 trials
+day 20: 20 trials
+day 21: 44 trials
+day 22: 34 trials
+day 23: 50 trials
+day 24: 25 trials
+day 25: 30 trials
+day 26: 50 trials
+day 27: 23 trials
+day 29: 24 trials
+day 30: 48 trials
+day 31: 48 trials
+day 34: 25 trials
+day 35: 25 trials
+day 36: 48 trials
+day 37: 46 trials
+day 38: 48 trials
+day 39: 23 trials
+day 40: 47 trials
+day 41: 24 trials
+day 42: 24 trials
+day 43: 30 trials
+day 44: 25 trials
+{
+ "date": "2026-12-28T03:37:43+09:00",
+ "commit": "45e8ddd",
+ "tt_metal": "18b718f8",
+ "profile": "accurate",
+ "split": "val",
+ "trials": 1426,
+ "steps": 321773,
+ "step_ms": {
+  "median": 0.622464925982058,
+  "p99": 0.9691866068169454,
+  "max": 5.138370092026889,
+  "mean": 0.629259924957644
+ },
+ "step_budget_ms": 80,
+ "bin_ms": 20,
+ "trial_s_median": 0.1363320214441046
+}
+step gate: docs/GATES.md on the test split, val metrics reported
+  $ python3 -I ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone/code/scripts/m3_gate.py ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone/code --data ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/hdf5_data_final
+{
+ "profile": "accurate",
+ "gate_split": "test",
+ "test": {
+  "trials": 1450,
+  "bf16_vs_fp32": {
+   "logits_nrmse_median": 0.0031334229595569815,
+   "logits_nrmse_p95": 0.005485977222233549,
+   "logits_pcc_min": 0.999890075366677,
+   "frame_argmax_agreement": 0.999197372548296,
+   "greedy_seq_match": 0.9682758620689655
+  },
+  "device_vs_fp32": {
+   "logits_nrmse_median": 0.0011063043547367378,
+   "logits_nrmse_p95": 0.001705720007816759,
+   "logits_pcc_min": 0.9999930515251486,
+   "frame_argmax_agreement": 0.9997724351286357,
+   "greedy_seq_match": 0.9917241379310345
+  },
+  "gate": {
+   "verdict": "PASS",
+   "rows": [
+    {
+     "key": "accurate/test/logits_nrmse_median",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.0011063043547367378,
+     "e_ref": 0.0031334229595569815,
+     "bound": 0.0067001344393354725,
+     "reason": "d_device 0.0011063 <= 1.5 * 0.00313342 + 0.002"
+    },
+    {
+     "key": "accurate/test/logits_nrmse_p95",
+     "verdict": "PASS",
+     "type": "relative_error",
+     "d_device": 0.001705720007816759,
+     "e_ref": 0.005485977222233549,
+     "bound": 0.010228965833350324,
+     "reason": "d_device 0.00170572 <= 1.5 * 0.00548598 + 0.002"
+    },
+    {
+     "key": "accurate/test/logits_pcc_min",
+     "verdict": "PASS",
+     "type": "similarity",
+     "d_device": 6.948474851387054e-06,
+     "e_ref": 0.00010992463332304414,
+     "bound": 0.0001748869499845662,
+     "reason": "d_device 6.94847e-06 <= 1.5 * 0.000109925 + 1e-05"
+    },
+    {
+     "key": "accurate/test/frame_argmax_agreement",
+     "verdict": "PASS",
+     "type": "agreement",
+     "d_device": 0.00022756487136432746,
+     "e_ref": 0.0008026274517040077,
+     "bound": 0.0022039411775560116,
+     "reason": "d_device 0.000227565 <= 1.5 * 0.000802627 + 0.001"
+    },
+    {
+     "key": "accurate/test/greedy_seq_match",
+     "verdict": "PASS",
+     "type": "agreement",
+     "d_device": 0.008275862068965467,
+     "e_ref": 0.03172413793103446,
+     "bound": 0.04858620689655169,
+     "reason": "d_device 0.00827586 <= 1.5 * 0.0317241 + 0.001"
+    }
+   ]
+  },
+  "device_meta": {
+   "date": "2026-12-28T03:34:01+09:00",
+   "commit": "45e8ddd",
+   "tt_metal": "18b718f8",
+   "profile": "accurate",
+   "split": "test",
+   "trials": 1450,
+   "steps": 325182,
+   "step_ms": {
+    "median": 0.622688967268914,
+    "p99": 1.0369296441785991,
+    "max": 4.400364006869495,
+    "mean": 0.6333058941250661
+   },
+   "step_budget_ms": 80,
+   "bin_ms": 20,
+   "trial_s_median": 0.13797026901738718
+  }
+ },
+ "val": {
+  "trials": 1426,
+  "bf16_vs_fp32": {
+   "logits_nrmse_median": 0.003122896257683392,
+   "logits_nrmse_p95": 0.0059144892379915815,
+   "logits_pcc_min": 0.9998936531542065,
+   "frame_argmax_agreement": 0.9991080668670149,
+   "greedy_seq_match": 0.9635343618513323
+  },
+  "device_vs_fp32": {
+   "logits_nrmse_median": 0.0011082617720788233,
+   "logits_nrmse_p95": 0.0016854349744689118,
+   "logits_pcc_min": 0.999990581109375,
+   "frame_argmax_agreement": 0.9997575930858089,
+   "greedy_seq_match": 0.9922861150070126
+  },
+  "per": {
+   "fp32": {
+    "per": 0.10192790877464245,
+    "edits": 4219,
+    "phonemes": 41392,
+    "trials": 1426
+   },
+   "bf16": {
+    "per": 0.10200038654812524,
+    "edits": 4222,
+    "phonemes": 41392,
+    "trials": 1426
+   },
+   "device": {
+    "per": 0.10180711248550445,
+    "edits": 4214,
+    "phonemes": 41392,
+    "trials": 1426
+   }
+  }
+ }
+}
+VERDICT PASS
+== rerun (in ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone) against the record (its HEAD, 45e8ddd); no tracked file of ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150 was written
+ M packaging/evidence/p150/wavefive-r7-9700x/m1/m1_per.json
+ M packaging/evidence/p150/wavefive-r7-9700x/m3/device_accurate_test.json
+ M packaging/evidence/p150/wavefive-r7-9700x/m3/device_accurate_val.json
+ M packaging/evidence/p150/wavefive-r7-9700x/m3/m3_gate_accurate.json
+?? packaging/evidence/p150/wavefive-r7-9700x/refs/
+  m1 per                                       record 0.10192790877464245      rerun 0.10192790877464245
+  m1 verdict                                   record REPRODUCED               rerun REPRODUCED
+  m1 trials                                    record 1426                     rerun 1426
+  device test commit                           record eb13fce                  rerun 45e8ddd
+  device test step ms median                   record 0.6208819977473468       rerun 0.622688967268914
+  device test step ms p99                      record 2.007098802132532        rerun 1.0369296441785991
+  device test step ms max                      record 101.72028900706209       rerun 4.400364006869495
+  device val commit                            record eb13fce                  rerun 45e8ddd
+  device val step ms median                    record 0.6190380081534386       rerun 0.622464925982058
+  device val step ms p99                       record 1.999551535118368        rerun 0.9691866068169454
+  device val step ms max                       record 99.80485797859728        rerun 5.138370092026889
+  gate verdict                                 record PASS                     rerun PASS
+  gate logits_nrmse_median d_device            record 0.0011063043547367378    rerun 0.0011063043547367378
+  gate logits_nrmse_median e_ref, bound        record (0.0031334229595569815, 0.0067001344393354725) rerun (0.0031334229595569815, 0.0067001344393354725)
+  gate logits_nrmse_p95 d_device               record 0.001705720007816759     rerun 0.001705720007816759
+  gate logits_nrmse_p95 e_ref, bound           record (0.005485977222233549, 0.010228965833350324) rerun (0.005485977222233549, 0.010228965833350324)
+  gate logits_pcc_min d_device                 record 6.948474851387054e-06    rerun 6.948474851387054e-06
+  gate logits_pcc_min e_ref, bound             record (0.00010992463332304414, 0.0001748869499845662) rerun (0.00010992463332304414, 0.0001748869499845662)
+  gate frame_argmax_agreement d_device         record 0.00022756487136432746   rerun 0.00022756487136432746
+  gate frame_argmax_agreement e_ref, bound     record (0.0008026274517040077, 0.0022039411775560116) rerun (0.0008026274517040077, 0.0022039411775560116)
+  gate greedy_seq_match d_device               record 0.008275862068965467     rerun 0.008275862068965467
+  gate greedy_seq_match e_ref, bound           record (0.03172413793103446, 0.04858620689655169) rerun (0.03172413793103446, 0.04858620689655169)
+gate verdict on this rerun: PASS (record: PASS on all 5 rows); full diff: git -C ~/brain-pub-2026-12-28/brain2text-t15-p150/brain2text-t15-p150/eval/repro/clone diff
+rc=0
+
+== 2026-12-28 03:37:51 KST card steps done
+ 03:37:51 up 6 days,  7:41,  6 users,  load average: 10.34, 10.89, 10.82
+2026-12-28 03:37:51 done
+CARD_PART rc=0

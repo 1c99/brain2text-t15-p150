@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tt-brain2text"
-version = "0.1.0"
+version = "0.1.1"
 description = "Brain-to-Text '25 T15 baseline GRU phoneme decoder, published with Card et al. (NEJM 2024), on a Tenstorrent Blackhole p150a"
 license = "Apache-2.0"
 requires-python = ">=3.10"

@@ -11,6 +11,7 @@ The M1, M2 and M3 numbers below were measured on this PC on 2026-12-24 (KST). Th
 | `refs/` (not in this repository) | the run's v2 reference manifest, sha256 `de89ba25f6f57904a0a55ca71a5dd86073f63a60daf0cea0f5f258849e6cc960`: ref_fp32 and ref_bf16 logits of the val and test splits. `code/scripts/refs.py` writes references only in the canonical CPU environment | eb13fce |
 | `m1/` | M1: fp32 reference, aggregate greedy PER on the full val split | eb13fce |
 | `m3/` | M3: device logits of the test and val splits (profile `accurate`, traced), the gate of docs/GATES.md, the run log and script | eb13fce |
+| `rerun-2026-12-28/` | a reproduction test of the gate from a clean clone, not the gate result: `card.log` (quickstart, device test, then `reproduce.sh --steps device,gate`). See the last section | 45e8ddd |
 | `gc-freeze-2026-12-26/` | the A/B of the garbage-collection fix: `SUMMARY.md`, run records, logs and wrappers, pinned by `SHA256SUMS` | 541429b (old), 7144cde to 9cbb8f1 (new) |
 
 No neural data file is here. `m1/m1_per.json` and `m3/m1m3_run.log` quote the true and decoded phonemes of five
@@ -56,7 +57,7 @@ rounds only the weights to bf16; that is the likely reason, not tested by changi
   length of its maximum step, and the fix removed both. The fix (`gc.freeze()` after trace capture) and its 7-pair A/B
   are in `gc-freeze-2026-12-26/SUMMARY.md`, which also says what those runs did not record.
 
-## Notes added 2026-12-28 (the measured records are unchanged)
+## Notes added 2026-12-28 (no measured number changed; the edits of two record files are said below)
 - `gc-freeze-2026-12-26/run_ab.sh` and `run_probe.sh` are the A/B's own wrappers. Like `m3/m1m3_run.sh` they use
   folders under the home folder of the test PC (`$HOME/...`) and do not run from a clone. They ship as recorded.
 - `gc-freeze-2026-12-26/SUMMARY.md` also states some things that no other file here records: the host-test and ruff
@@ -71,6 +72,15 @@ rounds only the weights to bf16; that is the likely reason, not tested by changi
   the CPU references that no record holds, a quoted training-log line that no file here holds, and the words "no
   deviations" in the `refs/` row were removed.
 - For publication, "a review" also replaces a named review tool in `gc-freeze-2026-12-26/SUMMARY.md` and
-  `gc-freeze-2026-12-26/mutation.txt`, and the sha256 of these two files in `gc-freeze-2026-12-26/SHA256SUMS` was updated.
+  `gc-freeze-2026-12-26/mutation.txt`, the review round numbers in them were dropped, and the sha256 of these two files in `gc-freeze-2026-12-26/SHA256SUMS` was updated.
 - For publication, the name of a remote-access program in the process lists of `gc-freeze-2026-12-26/load.txt` (11
   lines) was replaced with "(name removed)", and the sha256 of that file in `gc-freeze-2026-12-26/SHA256SUMS` was updated.
+
+## Reproduction test of 2026-12-28 (`rerun-2026-12-28/card.log`)
+The gate result of this port is the run of 2026-12-24 above. This is a later rerun from a clean clone, both splits on
+the card. It ran at commit 45e8ddd, a build of the public tree made before version 0.1.0 was published; that commit does
+not resolve here. Its `code/` differs from 0.1.0 by two input checks (`evalrun.py`, `weights.py`) and tests.
+The gate passed on all 5 rows again, and the device distance, the bf16 distance and the bound of every row equal the
+record's digit for digit, as does the M1 phoneme error rate. The references were computed again in that clone. The
+step times in the log were taken at a load average of 10 to 17 and are not speed figures. The log is as recorded, except
+that the path of the home folder is written as `~` (11 lines).
